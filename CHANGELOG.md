@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/bitwise-media-group/dex-client-controller/compare/v0.1.5...v0.1.6) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update bitwise-media-group/github-workflows action to v8.5.1 ([#71](https://github.com/bitwise-media-group/dex-client-controller/issues/71)) ([0fee0d4](https://github.com/bitwise-media-group/dex-client-controller/commit/0fee0d443081d07d69296923239e484b49d816d9))
+
 ## [0.1.5](https://github.com/bitwise-media-group/dex-client-controller/compare/v0.1.4...v0.1.5) (2026-12-03)
 
 
