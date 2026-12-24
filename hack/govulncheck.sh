@@ -40,7 +40,7 @@ if [ "$fail" -ne 0 ]; then
 fi
 
 for osv in $accepted; do
-  if echo "$called" | grep -qxF "$osv"; then
+  if grep -qxF "$osv" <<<"$called"; then
     echo "govulncheck: $osv reachable — accepted (see hack/govulncheck.sh)" >&2
   fi
 done
