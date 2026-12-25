@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.6](https://github.com/bitwise-media-group/dex-client-controller/compare/v0.1.5...v0.1.6) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update bitwise-media-group/github-workflows action to v8.5.1 ([#71](https://github.com/bitwise-media-group/dex-client-controller/issues/71)) ([0fee0d4](https://github.com/bitwise-media-group/dex-client-controller/commit/0fee0d443081d07d69296923239e484b49d816d9))
+* **deps:** update bitwise-media-group/github-workflows action to v9 - abandoned ([#80](https://github.com/bitwise-media-group/dex-client-controller/issues/80)) ([8fb73bd](https://github.com/bitwise-media-group/dex-client-controller/commit/8fb73bd271c2a0570fbba1108a61d821724fc0cb))
+* **deps:** update module github.com/bitwise-media-group/dex-client-controller to v0.1.5 ([#54](https://github.com/bitwise-media-group/dex-client-controller/issues/54)) ([4de89a2](https://github.com/bitwise-media-group/dex-client-controller/commit/4de89a2cfe49e2771c05f03b273a6cc52a1ef1af))
+* **deps:** update module google.golang.org/grpc to v1.86.0 ([#76](https://github.com/bitwise-media-group/dex-client-controller/issues/76)) ([3d77e2d](https://github.com/bitwise-media-group/dex-client-controller/commit/3d77e2daf59c584f6b701e9f83cedec4a99fcb12))
+
 ## [0.1.5](https://github.com/bitwise-media-group/dex-client-controller/compare/v0.1.4...v0.1.5) (2026-12-03)
 
 
